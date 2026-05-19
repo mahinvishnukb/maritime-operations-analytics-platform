@@ -333,7 +333,12 @@ The dashboard provides enterprise-style operational analytics and business intel
 ---
 
 # Dashboard Preview
-https://github.com/mahinvishnukb/maritime-operations-analytics-platform/blob/main/docs/Screenshot%202026-05-19%20at%201.56.25%E2%80%AFPM.png  
+
+## Interactive Maritime Analytics Dashboard
+
+![Dashboard Preview](docs/Screenshot%202026-05-19%20at%201.56.25%E2%80%AFPM.png)
+
+---
 ## Interactive Maritime Analytics Dashboard
 
 ![Dashboard](docs/output.png)
