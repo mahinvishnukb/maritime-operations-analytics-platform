@@ -1,0 +1,21 @@
+incident_type,severity,incident_status,total_incidents
+Security Issue,High,Under Investigation,518
+Mechanical Breakdown,High,Under Investigation,515
+Medical Emergency,Medium,Resolved,513
+Security Issue,Medium,Under Investigation,512
+Equipment Failure,Critical,Resolved,507
+Environmental Spill,Medium,Resolved,504
+Passenger Safety Issue,Critical,Open,503
+Navigation Error,Medium,Under Investigation,502
+Environmental Spill,Critical,Escalated,501
+Security Issue,Medium,Open,501
+Weather Delay,Medium,Open,501
+Fire Alarm,Low,Under Investigation,500
+Security Issue,High,Escalated,499
+Equipment Failure,Low,Escalated,497
+Environmental Spill,High,Open,496
+Fire Alarm,Medium,Open,496
+Passenger Safety Issue,Critical,Under Investigation,495
+Equipment Failure,Critical,Escalated,491
+Medical Emergency,Medium,Under Investigation,490
+Crew Injury,Low,Resolved,487

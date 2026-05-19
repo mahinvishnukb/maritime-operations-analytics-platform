@@ -1,0 +1,11 @@
+maintenance_type,total_records,total_cost,avg_cost,avg_downtime_days
+Cabin System Repair,15200,3841636097.0,252739.22,22.32
+Engine Inspection,15115,3816096990.0,252470.86,22.43
+Propulsion System Repair,15065,3807627208.0,252746.58,22.53
+Fuel System Maintenance,15088,3803885060.0,252113.27,22.53
+Electrical Repair,14993,3793868063.0,253042.62,22.69
+Hull Inspection,14918,3771505115.0,252815.73,22.49
+Communication System Check,14909,3769600179.0,252840.58,22.42
+Safety Equipment Inspection,14928,3763753726.0,252127.13,22.55
+Scheduled Dry Dock,14873,3745978564.0,251864.36,22.49
+Navigation System Check,14911,3744312240.0,251110.74,22.63

@@ -1,0 +1,16 @@
+ship_id,Ship_name,operational_region,total_assignments,active_assignments,completed_assignments
+SHP0083,Sea,Caribbean,62,16,19
+SHP0005,Destiny,South China Sea,59,14,16
+SHP0142,Voyager,Pacific,59,19,18
+SHP0084,Spirit,Pacific,58,19,14
+SHP0053,Amsterdam,Indian Ocean,51,12,13
+SHP0011,Glory,Caribbean,50,11,13
+SHP0024,Victory,Mediterranean,49,13,9
+SHP0025,Century,Indian Ocean,49,16,12
+SHP0063,Volendam,Caribbean,49,6,12
+SHP0133,Monarch,Caribbean,49,13,11
+SHP0144,Pride,North Atlantic,49,11,17
+SHP0113,Sun,Arctic Route,47,11,8
+SHP0073,Rhapsody,South China Sea,45,12,12
+SHP0116,Mariner,Caribbean,45,11,15
+SHP05551,Thomas Horizon,Baltic Sea,45,10,13

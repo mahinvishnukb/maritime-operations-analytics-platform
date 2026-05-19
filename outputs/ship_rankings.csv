@@ -1,0 +1,21 @@
+ship_id,Ship_name,operational_region,avg_operational_efficiency,efficiency_rank,dense_efficiency_rank
+SHP01342,Williams Atlantic,Arctic Route,88.1,1,1
+SHP00414,Jones Explorer,Mediterranean,87.9,2,2
+SHP03359,Byrd Atlantic,North Atlantic,87.75,3,3
+SHP02149,Gordon Explorer,Pacific,87.52,4,4
+SHP05343,Roth Voyager,Pacific,87.32,5,5
+SHP05917,French Odyssey,South China Sea,87.25,6,6
+SHP02185,Faulkner Odyssey,Arctic Route,87.19,7,7
+SHP06598,Gutierrez Voyager,Mediterranean,87.08,8,8
+SHP04017,Wilkinson Horizon,Mediterranean,87.06,9,9
+SHP03287,Johnson Majesty,Pacific,87.04,10,10
+SHP05954,Gregory Atlantic,Indian Ocean,86.98,11,11
+SHP02948,Harris Atlantic,Arctic Route,86.83,12,12
+SHP06438,Davies Atlantic,North Atlantic,86.81,13,13
+SHP06364,Johnson Navigator,Indian Ocean,86.68,14,14
+SHP06675,Campbell Majesty,Indian Ocean,86.34,15,15
+SHP07865,Brady Voyager,Arctic Route,86.33,16,16
+SHP04427,Kelly Explorer,South China Sea,86.27,17,17
+SHP03559,Williams Aurora,Arctic Route,86.27,18,18
+SHP09448,Miller Atlantic,Indian Ocean,86.24,19,19
+SHP00590,Thompson Discovery,Arctic Route,86.23,20,20

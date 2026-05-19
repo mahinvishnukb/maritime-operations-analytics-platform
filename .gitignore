@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+.DS_Store
+
+data/raw/
+data/processed/
+data/augmented/
+
+*.db
+*.sqlite3
+
+venv/
+env/

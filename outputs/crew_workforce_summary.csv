@@ -1,0 +1,21 @@
+role,contract_type,certification_level,total_crew_members,avg_years_experience,avg_salary_usd
+Deck Officer,Permanent,Expert,297,16.96,104735.21
+Medical Officer,Contract,Basic,296,17.57,106766.85
+Navigation Officer,Permanent,Basic,296,18.47,107938.78
+Chef,Temporary,Basic,293,17.95,102713.61
+Second Engineer,Contract,Advanced,292,19.32,106716.62
+Captain,Temporary,Intermediate,288,19.74,104774.61
+Medical Officer,Contract,Advanced,288,17.5,100273.35
+Security Officer,Contract,Basic,288,17.4,104804.0
+Chief Engineer,Seasonal,Basic,286,18.0,101642.95
+Steward,Permanent,Expert,285,18.28,107827.78
+Chef,Temporary,Intermediate,284,17.8,101793.17
+First Officer,Contract,Advanced,284,17.81,102267.84
+Captain,Contract,Expert,282,18.26,104743.21
+Electrician,Contract,Basic,282,18.07,101923.69
+First Officer,Permanent,Expert,282,18.74,105995.22
+Captain,Permanent,Basic,281,19.44,102945.29
+Chef,Temporary,Advanced,281,17.91,106191.88
+First Officer,Contract,Expert,281,18.87,110045.65
+First Officer,Seasonal,Basic,281,18.09,104167.22
+Mechanic,Seasonal,Expert,281,18.85,101814.07

@@ -1,0 +1,16 @@
+ship_id,Ship_name,maintenance_risk,operational_region,total_maintenance_records,total_maintenance_cost,avg_maintenance_cost,avg_downtime_days
+SHP0033,Xpedition,Medium,Caribbean,42,11735623.0,279419.6,24.55
+SHP0122,Empress,High,Indian Ocean,41,11078864.0,270216.2,21.56
+SHP0076,Dawn,Medium,Mediterranean,37,11069913.0,299186.84,20.92
+SHP0051,Magic,Medium,Arctic Route,44,10828441.0,246100.93,21.05
+SHP0020,Sensation,High,North Atlantic,39,10463694.0,268299.85,21.9
+SHP0068,Fantasia,Low,Caribbean,35,10419107.0,297688.77,22.89
+SHP0117,Navigator,Medium,Pacific,37,10260187.0,277302.35,20.08
+SHP0142,Voyager,Medium,Pacific,35,10238720.0,292534.86,20.46
+SHP0014,Inspiration,Medium,North Atlantic,42,10210054.0,243096.52,23.24
+SHP0048,QueenElizabethII,Critical,Indian Ocean,41,10208809.0,248995.34,22.44
+SHP0042,Mediterranea,Medium,Arctic Route,39,10073895.0,258305.0,21.69
+SHP0066,Zuiderdam,Medium,Pacific,38,10048591.0,264436.61,25.92
+SHP0126,Grandeur,Medium,Caribbean,35,10037225.0,286777.86,24.74
+SHP0107,Pacific,Medium,Indian Ocean,38,9691764.0,255046.42,20.89
+SHP0021,Spirit,Medium,Mediterranean,34,9622733.0,283021.56,19.97

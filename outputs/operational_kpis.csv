@@ -1,0 +1,16 @@
+ship_id,Ship_name,operational_region,avg_operational_efficiency,avg_fuel_consumption,avg_voyage_distance,avg_delay_hours,avg_co2_emissions
+SHP01342,Williams Atlantic,Arctic Route,88.1,322.57,6366.85,33.04,957.11
+SHP00414,Jones Explorer,Mediterranean,87.9,308.71,4001.83,37.89,938.91
+SHP03359,Byrd Atlantic,North Atlantic,87.75,256.49,4573.24,40.09,728.4
+SHP02149,Gordon Explorer,Pacific,87.52,295.33,4526.71,34.51,852.65
+SHP05343,Roth Voyager,Pacific,87.32,318.1,5362.83,40.7,952.55
+SHP05917,French Odyssey,South China Sea,87.25,309.46,4950.03,33.28,957.84
+SHP02185,Faulkner Odyssey,Arctic Route,87.19,258.69,4013.26,34.05,747.46
+SHP06598,Gutierrez Voyager,Mediterranean,87.08,288.18,4942.53,39.64,896.98
+SHP04017,Wilkinson Horizon,Mediterranean,87.06,264.82,5504.09,44.31,793.93
+SHP03287,Johnson Majesty,Pacific,87.04,308.47,4879.96,40.42,881.67
+SHP05954,Gregory Atlantic,Indian Ocean,86.98,289.96,4358.44,28.1,850.71
+SHP02948,Harris Atlantic,Arctic Route,86.83,325.57,4871.64,44.42,1006.34
+SHP06438,Davies Atlantic,North Atlantic,86.81,314.44,4729.37,21.26,923.98
+SHP06364,Johnson Navigator,Indian Ocean,86.68,287.04,4247.08,38.12,861.8
+SHP06675,Campbell Majesty,Indian Ocean,86.34,238.6,6161.3,39.45,714.48
