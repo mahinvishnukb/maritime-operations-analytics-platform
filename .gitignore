@@ -13,3 +13,4 @@ data/augmented/
 
 venv/
 env/
+._*
