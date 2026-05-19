@@ -332,6 +332,11 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
+
+![Dashboard](docs/output.png)
+
+---
+
 # Dashboard Preview
 
 ## Interactive Maritime Analytics Dashboard
@@ -339,11 +344,7 @@ The dashboard provides enterprise-style operational analytics and business intel
 ![Dashboard Preview](docs/Screenshot%202026-05-19%20at%201.56.25%E2%80%AFPM.png)
 
 ---
-## Interactive Maritime Analytics Dashboard
 
-![Dashboard](docs/output.png)
-
----
 
 # Running the Project
 
