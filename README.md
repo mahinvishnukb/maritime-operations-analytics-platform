@@ -273,7 +273,7 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
-# 🔧 Maintenance Analytics
+# Maintenance Analytics
 
 ### Features
 
@@ -290,7 +290,7 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
-# 👨‍✈️ Crew Analytics
+# Crew Analytics
 
 ### Features
 
@@ -307,7 +307,7 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
-# ⚠️ Incident & Training Analytics
+# Incident & Training Analytics
 
 ### Features
 
@@ -324,7 +324,7 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
-# 🖼️ ER Diagram
+# ER Diagram
 
 ## Maritime Operations Database ERD
 
@@ -332,7 +332,7 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
-# 📸 Dashboard Preview
+# Dashboard Preview
 
 ## Interactive Maritime Analytics Dashboard
 
@@ -340,11 +340,11 @@ The dashboard provides enterprise-style operational analytics and business intel
 
 ---
 
-# ▶️ Running the Project
+# Running the Project
 
 ---
 
-# 1️⃣ Clone Repository
+# 1 Clone Repository
 
 ```bash
 git clone https://github.com/mahinvishnukb/maritime-operations-analytics-platform.git
@@ -352,7 +352,7 @@ git clone https://github.com/mahinvishnukb/maritime-operations-analytics-platfor
 
 ---
 
-# 2️⃣ Navigate to Project
+# 2 Navigate to Project
 
 ```bash
 cd maritime-operations-analytics-platform
@@ -360,7 +360,7 @@ cd maritime-operations-analytics-platform
 
 ---
 
-# 3️⃣ Install Dependencies
+# 3 Install Dependencies
 
 ```bash
 pip install pandas numpy matplotlib plotly streamlit faker graphviz
@@ -368,7 +368,7 @@ pip install pandas numpy matplotlib plotly streamlit faker graphviz
 
 ---
 
-# 4️⃣ Run Streamlit Dashboard
+# 4 Run Streamlit Dashboard
 
 ```bash
 streamlit run dashboard/App.py
@@ -376,7 +376,7 @@ streamlit run dashboard/App.py
 
 ---
 
-# 📌 Key Business Intelligence KPIs
+# Key Business Intelligence KPIs
 
 The platform tracks multiple enterprise operational KPIs including:
 
@@ -394,7 +394,7 @@ The platform tracks multiple enterprise operational KPIs including:
 
 ---
 
-# 🧠 Skills Demonstrated
+# Skills Demonstrated
 
 This project demonstrates practical skills in:
 
@@ -411,62 +411,3 @@ This project demonstrates practical skills in:
 - Operational Reporting
 
 ---
-
-# 💼 Portfolio Value
-
-This project is designed as a portfolio-level enterprise analytics system suitable for showcasing skills related to:
-
-- Data Analyst Roles
-- Business Intelligence Roles
-- Data Engineering Roles
-- SQL Developer Roles
-- Analytics Engineering
-- Operations Analytics
-- Dashboard Development
-
----
-
-# 🚀 Future Improvements
-
-Potential future enhancements include:
-
-- PostgreSQL Migration
-- Real-Time Data Streaming
-- Predictive Maintenance Models
-- Machine Learning Integration
-- Cloud Deployment
-- Authentication System
-- REST API Integration
-- Role-Based Access Control
-- Real-Time Operational Monitoring
-
----
-
-# 👨‍💻 Author
-
-## Mahin Vishnu K B
-
-Master of Applied Computer Science  
-St. Francis Xavier University
-
-### GitHub
-https://github.com/mahinvishnukb
-
-### LinkedIn
-(Add your LinkedIn profile here)
-
----
-
-# ⭐ Project Status
-
-## Completed ✅
-
-Enterprise Maritime Operations & Crew Analytics Platform successfully developed with:
-
-- End-to-End Analytics Workflow
-- Enterprise Database Design
-- SQL Analytics
-- Interactive Dashboard
-- Business Intelligence Reporting
-- GitHub Deployment
-- Portfolio Integration
